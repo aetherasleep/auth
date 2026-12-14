@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local OSINT database & cached rulesets (keep investigation data private)
+api/osint_graph.db
+api/osint_graph.db-wal
+api/osint_graph.db-shm
+api/wmn-data.json
+
+# Secrets & environment
+.env
+*.log

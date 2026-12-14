@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+requests
+httpx
+curl_cffi
+dnspython
+python-whois
+tldextract
+phonenumbers
+pywebview
+playwright
+playwright-stealth
+websockets
